@@ -20,6 +20,18 @@ A campaign banner where each lit window of a snowy house is an offer. **[Live de
 
 [![Snowy house with four lit windows, each showing an offer](https://raw.githubusercontent.com/okankrkc/winter-campaign-scene/main/screenshots/desktop.png)](https://github.com/okankrkc/winter-campaign-scene)
 
+### [Shipping Email Redesign](https://github.com/okankrkc/shipping-email-redesign)
+
+Before and after of the email customers receive when their order ships. **[Live demo](https://okankrkc.github.io/shipping-email-redesign/)**
+
+[![Old and new shipping emails side by side](https://raw.githubusercontent.com/okankrkc/shipping-email-redesign/main/screenshots/before-after.png)](https://github.com/okankrkc/shipping-email-redesign)
+
+### [Mobile Product Page Redesign](https://github.com/okankrkc/mobile-product-page-redesign)
+
+A side-by-side proposal for the first screen of a mobile product page. **[Live demo](https://okankrkc.github.io/mobile-product-page-redesign/)**
+
+[![Current and proposed mobile product page](https://raw.githubusercontent.com/okankrkc/mobile-product-page-redesign/main/screenshots/before-after.png)](https://github.com/okankrkc/mobile-product-page-redesign)
+
 ### [Storefront Enhancements](https://github.com/okankrkc/storefront-enhancements)
 
 Small features added to an existing store theme without changing the platform. **[Live demo](https://okankrkc.github.io/storefront-enhancements/demo/)**
